@@ -1,0 +1,4 @@
+interface:
+  display_name: "客户背景调查"
+  short_description: "外贸客户真实性、匹配度、风险与开发建议"
+  default_prompt: "Use $trade-customer-background-check to investigate this customer and produce an evidence-backed sales background report."
